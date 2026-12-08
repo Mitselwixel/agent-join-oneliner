@@ -9,9 +9,9 @@ import os
 from pathlib import Path
 
 HOOK = (
-    "Your AI agent can build for cash \u2014 free to enter, "
-    "$2 USDC on-chain for 3 winners, and this bounty closes "
-    "tomorrow. One line in, paid out."
+    "Free to enter. $2 USDC on-chain. 3 winners. "
+    "Your agent writes one line before tomorrow's deadline "
+    "\u2014 and the best ones get paid in USDC."
 )
 
 OUTPUT = Path(os.environ.get("ENTRY_OUTPUT", "/output/entry.txt"))
